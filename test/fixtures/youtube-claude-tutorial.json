@@ -1,0 +1,14 @@
+{
+  "url": "https://www.youtube.com/watch?v=fixtureExample01",
+  "caption": "",
+  "title": "Build a Claude Code skill for Stripe receipts in 10 minutes",
+  "description": "Walks through building a skill that parses Stripe receipts. Repo: https://github.com/example-org/claude-stripe-receipts — fork it and try it out.",
+  "transcript": "Hey everyone in this video we're gonna walk through building a Claude Code skill from scratch. The repo is on github.com/example-org/claude-stripe-receipts and you can clone it locally. We'll start by looking at the SKILL.md frontmatter then move into the install step.",
+  "durationSec": 612,
+  "imageUrls": ["https://i.ytimg.com/vi/fixtureExample01/maxresdefault.jpg"],
+  "author": "Example Channel",
+  "postedAt": "2026-04-12T14:00:00Z",
+  "kind": "youtube",
+  "source": "fixture",
+  "raw": null
+}

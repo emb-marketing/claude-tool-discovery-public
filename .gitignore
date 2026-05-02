@@ -1,0 +1,15 @@
+node_modules/
+.cache/
+.env
+.env.*
+!.env.example
+reports/
+*.log
+.DS_Store
+.tmp/
+
+# Local agent/workspace state. Keep public repo docs generic.
+AGENTS.md
+.agents/
+.claude/
+.mcp.json

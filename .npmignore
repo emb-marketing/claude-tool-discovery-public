@@ -1,0 +1,23 @@
+# Keep accidental npm tarballs focused on the runnable CLI/library.
+node_modules/
+.cache/
+.tmp/
+reports/
+*.log
+.DS_Store
+
+# Local environment and agent/workspace files.
+.env
+.env.*
+!.env.example
+AGENTS.md
+CLAUDE.md
+.agents/
+.claude/
+.mcp.json
+
+# Development-only files that are useful in git but not in a package tarball.
+PROJECT_MAP.md
+test/*.test.js
+test/coverage-harness.js
+scripts/

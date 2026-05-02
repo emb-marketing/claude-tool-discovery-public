@@ -1,0 +1,14 @@
+{
+  "url": "https://www.facebook.com/example.user/posts/1234567890",
+  "caption": "Sharing a Claude tool I've been using daily — https://github.com/example-org/claude-stripe-receipts . Fully automated receipt parsing from Gmail.",
+  "title": "Example User on Facebook",
+  "description": "Sharing a Claude tool I've been using daily — https://github.com/example-org/claude-stripe-receipts . Fully automated receipt parsing from Gmail.",
+  "transcript": null,
+  "durationSec": null,
+  "imageUrls": [],
+  "author": "Example User",
+  "postedAt": null,
+  "kind": "facebook",
+  "source": "fixture",
+  "raw": null
+}

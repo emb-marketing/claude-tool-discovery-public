@@ -1,0 +1,48 @@
+{
+  "name": "claude-tool-discovery",
+  "version": "0.4.0",
+  "description": "Discover Claude/Codex skills, MCP servers, and developer tools from social posts or direct URLs, then generate a local install plan.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "discover": "bin/discover.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "test/fixtures/",
+    ".env.example",
+    "LICENSE",
+    "README.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/emb-marketing/claude-tool-discovery.git"
+  },
+  "keywords": [
+    "claude",
+    "codex",
+    "mcp",
+    "skills",
+    "discovery",
+    "cli"
+  ],
+  "scripts": {
+    "discover": "node bin/discover.js",
+    "smoke": "node bin/discover.js --dry --fixture explicit-github",
+    "test": "node --test 'test/*.test.js'",
+    "lint": "node --check bin/discover.js && find src -name '*.js' -exec node --check {} \\;"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.65.0",
+    "@mendable/firecrawl-js": "^4.4.0",
+    "cheerio": "^1.0.0",
+    "dotenv": "^16.4.7",
+    "p-limit": "^6.2.0",
+    "youtube-transcript": "^1.3.1"
+  }
+}
